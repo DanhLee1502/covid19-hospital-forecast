@@ -1,0 +1,11 @@
+{
+  "rows": 50541,
+  "columns": 66,
+  "duplicate_rows_dropped": 0,
+  "negative_values_set_to_null": 845,
+  "rows_flagged_negative": 655,
+  "rows_flagged_spike": 1534,
+  "cumulative_vaccination_drops_fixed": 412,
+  "short_gaps_interpolated": 354,
+  "analysis_rows": 46614
+}

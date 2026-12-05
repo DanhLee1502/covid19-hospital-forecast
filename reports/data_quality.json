@@ -1,0 +1,68 @@
+[
+  {
+    "name": "all expected states present",
+    "severity": "error",
+    "passed": true,
+    "detail": "51 states; missing []"
+  },
+  {
+    "name": "(state, date) is unique",
+    "severity": "error",
+    "passed": true,
+    "detail": "0 duplicates"
+  },
+  {
+    "name": "no negative daily counts",
+    "severity": "error",
+    "passed": true,
+    "detail": "0 negative values"
+  },
+  {
+    "name": "% vaccinated within [0, 100]",
+    "severity": "error",
+    "passed": true,
+    "detail": "min 0.00, max 100.00"
+  },
+  {
+    "name": "cumulative vaccination never decreases",
+    "severity": "error",
+    "passed": true,
+    "detail": "0 decreases"
+  },
+  {
+    "name": "complete daily calendar in analysis window",
+    "severity": "error",
+    "passed": true,
+    "detail": "expected 914 days per state; min 914, max 914"
+  },
+  {
+    "name": "analysis rows = states x days",
+    "severity": "error",
+    "passed": true,
+    "detail": "46,614 rows"
+  },
+  {
+    "name": "test positivity within [0, 100]",
+    "severity": "error",
+    "passed": true,
+    "detail": "max 100.0"
+  },
+  {
+    "name": "hospital occupancy missing < 2% from 08/2020",
+    "severity": "warn",
+    "passed": true,
+    "detail": "0.00% missing"
+  },
+  {
+    "name": "backlog spikes < 5% of rows",
+    "severity": "warn",
+    "passed": true,
+    "detail": "3.16% flagged"
+  },
+  {
+    "name": "% vaccinated capped at 100 in few rows",
+    "severity": "warn",
+    "passed": true,
+    "detail": "397 rows capped"
+  }
+]

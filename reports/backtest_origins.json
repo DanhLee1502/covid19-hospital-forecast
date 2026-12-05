@@ -1,0 +1,128 @@
+[
+  {
+    "origin": "2021-01-27",
+    "train_rows": 41643,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-02-24",
+    "train_rows": 45927,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-03-24",
+    "train_rows": 50211,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-04-21",
+    "train_rows": 54495,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-05-19",
+    "train_rows": 58779,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-06-16",
+    "train_rows": 63063,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-07-14",
+    "train_rows": 67347,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-08-11",
+    "train_rows": 71631,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-09-08",
+    "train_rows": 75915,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-10-06",
+    "train_rows": 80199,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-11-03",
+    "train_rows": 84483,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-12-01",
+    "train_rows": 88767,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2021-12-29",
+    "train_rows": 93051,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2022-01-26",
+    "train_rows": 97335,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2022-02-23",
+    "train_rows": 101619,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2022-03-23",
+    "train_rows": 105903,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2022-04-20",
+    "train_rows": 110187,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2022-05-18",
+    "train_rows": 114471,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2022-06-15",
+    "train_rows": 118755,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2022-07-13",
+    "train_rows": 123039,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  },
+  {
+    "origin": "2022-08-10",
+    "train_rows": 127323,
+    "test_rows": 153,
+    "ets_fallbacks": 0
+  }
+]

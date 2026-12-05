@@ -1,0 +1,67 @@
+﻿Cột,Nhóm,Kiểu dữ liệu,Mô tả
+date,Định danh & thời gian,Thời gian,Ngày ghi nhận
+location_key,Định danh & thời gian,Định danh,Mã địa điểm (US_XX)
+subregion1_code,Định danh & thời gian,Định danh / Không gian,Mã bang 2 chữ cái
+subregion1_name,Định danh & thời gian,Định danh,Tên bang
+new_confirmed,Dịch tễ,Tỉ lệ,Số ca nhiễm mới trong ngày
+new_deceased,Dịch tễ,Tỉ lệ,Số ca tử vong mới trong ngày
+new_tested,Dịch tễ,Tỉ lệ,Số xét nghiệm mới trong ngày
+cumulative_confirmed,Dịch tễ,Tỉ lệ,Tổng số ca nhiễm lũy kế
+cumulative_deceased,Dịch tễ,Tỉ lệ,Tổng số tử vong lũy kế
+cumulative_tested,Dịch tễ,Tỉ lệ,Tổng số xét nghiệm lũy kế
+new_hospitalized_patients,Nhập viện,Tỉ lệ,Số bệnh nhân nhập viện mới
+current_hospitalized_patients,Nhập viện,Tỉ lệ,Số bệnh nhân đang nằm viện
+current_intensive_care_patients,Nhập viện,Tỉ lệ,Số bệnh nhân đang điều trị ICU
+new_persons_vaccinated,Tiêm chủng,Tỉ lệ,Số người tiêm mũi đầu mới
+new_persons_fully_vaccinated,Tiêm chủng,Tỉ lệ,Số người tiêm đủ liều mới
+new_vaccine_doses_administered,Tiêm chủng,Tỉ lệ,Số liều vaccine tiêm mới
+cumulative_persons_vaccinated,Tiêm chủng,Tỉ lệ,Số người đã tiêm ít nhất 1 mũi (lũy kế)
+cumulative_persons_fully_vaccinated,Tiêm chủng,Tỉ lệ,Số người đã tiêm đủ liều (lũy kế)
+cumulative_vaccine_doses_administered,Tiêm chủng,Tỉ lệ,Tổng số liều đã tiêm (lũy kế)
+stringency_index,Chính sách,Tỉ lệ (chỉ số 0–100),Chỉ số mức độ nghiêm ngặt Oxford
+school_closing,Chính sách,Thứ tự,Đóng cửa trường học (0–3)
+workplace_closing,Chính sách,Thứ tự,Đóng cửa nơi làm việc (0–3)
+cancel_public_events,Chính sách,Thứ tự,Hủy sự kiện công cộng (0–2)
+restrictions_on_gatherings,Chính sách,Thứ tự,Hạn chế tụ tập (0–4)
+stay_at_home_requirements,Chính sách,Thứ tự,Yêu cầu ở nhà (0–3)
+facial_coverings,Chính sách,Thứ tự,Yêu cầu đeo khẩu trang (0–4)
+vaccination_policy,Chính sách,Thứ tự,Chính sách tiêm chủng (0–5)
+mobility_retail_and_recreation,Di chuyển,Khoảng,% thay đổi tới bán lẻ & giải trí
+mobility_grocery_and_pharmacy,Di chuyển,Khoảng,% thay đổi tới tạp hóa & nhà thuốc
+mobility_parks,Di chuyển,Khoảng,% thay đổi tới công viên
+mobility_transit_stations,Di chuyển,Khoảng,% thay đổi tới bến giao thông
+mobility_workplaces,Di chuyển,Khoảng,% thay đổi tới nơi làm việc
+mobility_residential,Di chuyển,Khoảng,% thay đổi thời gian ở nhà
+population,Dân số & địa lý,Tỉ lệ,Dân số
+area_sq_km,Dân số & địa lý,Tỉ lệ,Diện tích (km²)
+life_expectancy,Dân số & địa lý,Tỉ lệ,Tuổi thọ trung bình
+latitude,Dân số & địa lý,Không gian,Vĩ độ trung tâm bang
+longitude,Dân số & địa lý,Không gian,Kinh độ trung tâm bang
+average_temperature_celsius,Thời tiết,Khoảng,Nhiệt độ trung bình (°C)
+relative_humidity,Thời tiết,Tỉ lệ,Độ ẩm tương đối (%)
+flag_negative,Cờ chất lượng,Định danh (nhị phân),Dòng có giá trị new_* âm đã chuyển thành NaN
+year,Thời gian,Thời gian,Năm
+flag_spike,Cờ chất lượng,Định danh (nhị phân),Ngày dồn số (> 5 lần trung vị 15 ngày)
+in_analysis_period,Thời gian,Định danh (nhị phân),Thuộc giai đoạn 01/03/2020 – 31/08/2022
+region,Dân số & địa lý,Định danh,"Vùng Census: Đông Bắc, Trung Tây, Nam, Tây"
+wave,Thời gian,Thứ tự,Làn sóng dịch: Trước Delta < Delta < Omicron
+month,Thời gian,Thời gian,Tháng (ngày đầu tháng)
+week,Thời gian,Thời gian,Tuần (thứ Hai đầu tuần)
+density_per_km2,Dân số & địa lý,Tỉ lệ,Mật độ dân số (người/km²)
+new_confirmed_7d,Dịch tễ,Tỉ lệ,Số ca nhiễm mới trong ngày – TB 7 ngày
+new_deceased_7d,Dịch tễ,Tỉ lệ,Số ca tử vong mới trong ngày – TB 7 ngày
+new_tested_7d,Dịch tễ,Tỉ lệ,Số xét nghiệm mới trong ngày – TB 7 ngày
+new_hospitalized_patients_7d,Nhập viện,Tỉ lệ,Số bệnh nhân nhập viện mới – TB 7 ngày
+new_persons_fully_vaccinated_7d,Tiêm chủng,Tỉ lệ,Số người tiêm đủ liều mới – TB 7 ngày
+new_confirmed_7d_per100k,Dịch tễ,Tỉ lệ,Số ca nhiễm mới trong ngày – TB 7 ngày /100.000 dân
+new_deceased_7d_per100k,Dịch tễ,Tỉ lệ,Số ca tử vong mới trong ngày – TB 7 ngày /100.000 dân
+new_hospitalized_patients_7d_per100k,Nhập viện,Tỉ lệ,Số bệnh nhân nhập viện mới – TB 7 ngày /100.000 dân
+current_hospitalized_patients_per100k,Nhập viện,Tỉ lệ,Số bệnh nhân đang nằm viện /100.000 dân
+current_intensive_care_patients_per100k,Nhập viện,Tỉ lệ,Số bệnh nhân đang điều trị ICU /100.000 dân
+cumulative_confirmed_per100k,Dịch tễ,Tỉ lệ,Tổng số ca nhiễm lũy kế /100.000 dân
+cumulative_deceased_per100k,Dịch tễ,Tỉ lệ,Tổng số tử vong lũy kế /100.000 dân
+flag_pct_vaccinated_over100,Cờ chất lượng,Định danh (nhị phân),% tiêm ≥1 mũi vượt 100% trước khi giới hạn
+pct_vaccinated,Tiêm chủng,Tỉ lệ,% dân số tiêm ít nhất 1 mũi
+flag_pct_fully_vaccinated_over100,Cờ chất lượng,Định danh (nhị phân),% tiêm đủ liều vượt 100% trước khi giới hạn
+pct_fully_vaccinated,Tiêm chủng,Tỉ lệ,% dân số tiêm đủ liều
+test_positivity_7d,Dịch tễ,Tỉ lệ,test_positivity – TB 7 ngày

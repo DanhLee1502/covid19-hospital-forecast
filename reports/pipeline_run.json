@@ -1,0 +1,68 @@
+{
+  "started_at": "2026-12-05T15:09:34+00:00",
+  "stages": [
+    {
+      "stage": "ingest",
+      "status": "ok",
+      "seconds": 2.15,
+      "result": {
+        "rows": 50541,
+        "columns": 40
+      }
+    },
+    {
+      "stage": "clean",
+      "status": "ok",
+      "seconds": 0.74,
+      "result": {
+        "rows": 50541,
+        "columns": 66,
+        "duplicate_rows_dropped": 0,
+        "negative_values_set_to_null": 845,
+        "rows_flagged_negative": 655,
+        "rows_flagged_spike": 1534,
+        "cumulative_vaccination_drops_fixed": 412,
+        "short_gaps_interpolated": 354,
+        "analysis_rows": 46614
+      }
+    },
+    {
+      "stage": "check",
+      "status": "ok",
+      "seconds": 0.08,
+      "result": {
+        "checks": 11,
+        "failed_errors": 0,
+        "failed_warnings": 0
+      }
+    },
+    {
+      "stage": "load",
+      "status": "ok",
+      "seconds": 0.64,
+      "result": {
+        "dim_state": 51,
+        "dim_date": 991,
+        "fact_state_daily": 50541,
+        "reconciliation": {
+          "skipped": false,
+          "match": true,
+          "columns": 20
+        }
+      }
+    },
+    {
+      "stage": "backtest",
+      "status": "ok",
+      "seconds": 233.65,
+      "result": {
+        "origins": 21,
+        "predictions": 12852,
+        "seconds": 232.3,
+        "ets_fallbacks": 0,
+        "best_interval_score95": "lgbm_cqr"
+      }
+    }
+  ],
+  "status": "ok"
+}

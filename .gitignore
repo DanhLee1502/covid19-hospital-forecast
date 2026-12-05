@@ -1,0 +1,15 @@
+# data is rebuilt by the pipeline (python -m covidpipe run --source remote)
+data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.part
+
+# original course report (PDF/Word): contains personal details, not for the public repo
+legacy/report/
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
