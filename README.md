@@ -1,6 +1,6 @@
 # COVID-19 hospital occupancy: data pipeline and forecast backtest
 
-This started as my individual course project on U.S. COVID-19 data (4 Jupyter notebooks and a report, kept in
+This started as my own exploratory analysis of U.S. COVID-19 data (4 Jupyter notebooks and a report, kept in
 `legacy/`). This repository rebuilds it as:
 
 - **a data pipeline**: ingest, cleaning, a data-quality gate and a DuckDB star schema, with a check that
@@ -124,4 +124,3 @@ Data: [Google COVID-19 Open Data](https://github.com/GoogleCloudPlatform/covid-1
 which aggregates sources including the U.S. CDC, the Oxford COVID-19 Government Response Tracker and Google
 Community Mobility Reports. The source stopped updating in 09/2022; the analysis window is 03/2020 to 08/2022.
 
-The original notebooks in `legacy/` were written as a course project for Data Visualization at Saigon University.

@@ -5,7 +5,7 @@ data/
 *.parquet
 *.part
 
-# original course report (PDF/Word): contains personal details, not for the public repo
+# original report (PDF/Word): contains personal details, not for the public repo
 legacy/report/
 
 __pycache__/
