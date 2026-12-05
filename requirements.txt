@@ -4,6 +4,7 @@ numpy==2.3.4
 pyarrow==25.0.0
 duckdb==1.5.5
 lightgbm==4.7.0
+scikit-learn==1.7.2
 statsmodels==0.15.0
 matplotlib==3.10.6
 pytest==9.1.1

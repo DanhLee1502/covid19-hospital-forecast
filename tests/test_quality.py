@@ -1,3 +1,4 @@
+import pandas as pd
 import pytest
 
 from conftest import TEST_STATES
@@ -15,7 +16,7 @@ def test_clean_synthetic_data_passes(silver):
 
 def test_duplicate_rows_fail(silver):
     bad = silver.copy()
-    bad = bad._append(bad.iloc[[500]], ignore_index=True)
+    bad = pd.concat([bad, bad.iloc[[500]]], ignore_index=True)
     assert "(state, date) is unique" in _failed(bad)
 
 
