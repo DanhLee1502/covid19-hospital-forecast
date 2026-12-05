@@ -28,17 +28,41 @@ def test_leakage_guard_raises():
         backtest.check_no_leakage(rows, pd.Timestamp("2021-05-02"))
 
 
-def test_forecasts_do_not_depend_on_data_after_the_origin(silver):
-    """Rewrite every value after the origin; forecasts made at the origin must not move."""
-    origin = pd.Timestamp("2021-06-16")
-    p1, _ = backtest.forecast_origin(build_panel(silver), make_supervised(build_panel(silver)), origin, quick=True)
+# Every column build_panel reads to make the target and the features.
+MODEL_INPUTS = ["current_hospitalized_patients_per100k", "new_confirmed_7d_per100k",
+                "new_deceased_7d_per100k", "current_intensive_care_patients_per100k",
+                "test_positivity_7d", "pct_fully_vaccinated", "stringency_index", "mobility_workplaces"]
 
+
+ORIGIN = pd.Timestamp("2021-06-16")
+
+
+def _rewrite_after(silver: pd.DataFrame, origin: pd.Timestamp) -> pd.DataFrame:
+    """Same data up to the origin; every numeric value after it replaced by 7x + 3."""
+    numeric = silver.select_dtypes("number").columns
+    assert set(MODEL_INPUTS) <= set(numeric)
+    for c in MODEL_INPUTS:  # an input that never varies could not reveal a leak
+        assert silver.loc[silver["in_analysis_period"], c].nunique() > 10, c
     future = silver.copy()
+    future[numeric] = future[numeric].astype(float)
     after = future["date"] > origin
-    for c in ["current_hospitalized_patients_per100k", "new_confirmed_7d_per100k",
-              "current_intensive_care_patients_per100k", "stringency_index"]:
-        future.loc[after, c] = future.loc[after, c] * 7 + 3
-    p2, _ = backtest.forecast_origin(build_panel(future), make_supervised(build_panel(future)), origin, quick=True)
+    future.loc[after, numeric] = future.loc[after, numeric] * 7 + 3
+    return future
+
+
+def test_features_up_to_the_origin_ignore_later_values(silver):
+    """Catches a feature built from later days, even one the model happens not to use."""
+    before = build_panel(silver)
+    after = build_panel(_rewrite_after(silver, ORIGIN))
+    keep = lambda p: p[p["date"] <= ORIGIN].reset_index(drop=True)  # noqa: E731
+    pd.testing.assert_frame_equal(keep(before), keep(after), check_dtype=False)
+
+
+def test_forecasts_ignore_every_value_after_the_origin(silver):
+    """Catches training on outcomes not yet known at the origin."""
+    p1, _ = backtest.forecast_origin(build_panel(silver), make_supervised(build_panel(silver)), ORIGIN, quick=True)
+    future = _rewrite_after(silver, ORIGIN)
+    p2, _ = backtest.forecast_origin(build_panel(future), make_supervised(build_panel(future)), ORIGIN, quick=True)
 
     assert set(p1["model"]) == {"naive", "ets", "lgbm", "lgbm_cqr"}
     np.testing.assert_allclose(p1[models.QCOLS].to_numpy(), p2[models.QCOLS].to_numpy())

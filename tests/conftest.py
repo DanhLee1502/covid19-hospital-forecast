@@ -29,7 +29,9 @@ def make_bronze(states=TEST_STATES, seed: int = 0) -> pd.DataFrame:
             "date": dates.strftime("%Y-%m-%d"), "location_key": f"US_{st}",
             "subregion1_code": st, "subregion1_name": f"State {st}",
             "new_confirmed": cases, "new_deceased": np.round(cases * 0.01),
-            "new_tested": cases * 10, "new_hospitalized_patients": np.round(cases * 0.05),
+            # testing volume varies so test positivity is not constant (a constant feature would hide leaks)
+            "new_tested": np.round(cases * (10 + 3 * np.sin(t / 20))),
+            "new_hospitalized_patients": np.round(cases * 0.05),
             "current_hospitalized_patients": hosp, "current_intensive_care_patients": hosp * 0.25,
             "cumulative_persons_vaccinated": cum_vax * 1.1,
             "cumulative_persons_fully_vaccinated": cum_vax,
