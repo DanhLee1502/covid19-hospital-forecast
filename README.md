@@ -52,6 +52,20 @@ duration. A full run takes about 4 minutes on a laptop, almost all of it in the 
 The cleaning port was also compared with the notebook's cleaned table: all 66 columns are identical on all
 50,541 rows.
 
+## Power BI dashboard
+
+The report tracks U.S. COVID-19 hospital occupancy and reported case fatality rates across 50 states and D.C.
+Three KPI cards summarize confirmed cases, reported deaths, and reported case fatality rate. A ranked bar chart
+shows the 10 reporting areas with the highest ratios of reported deaths to confirmed cases.
+
+![Power BI dashboard with three KPI cards, a hospital occupancy trend, a case fatality ranking, and a reporting coverage chart](powerbi/dashboard.png)
+
+The daily occupancy rate divides the number of hospitalized patients by the population of areas reporting
+occupancy that day, then scales the result to 100,000 residents. The occupancy chart starts on April 21, 2020,
+when 40 states and D.C. reported data. The coverage chart shows how many areas supplied occupancy data each day.
+
+[Download the Power BI report](powerbi/covid19_hospital_dashboard.pbix).
+
 ## Forecasting
 
 ### Target
